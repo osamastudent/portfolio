@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Osama Ahmad | Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@2.15.1/devicon.min.css">
+
+ <!-- 1. Include Toastr CSS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/css/toastr.min.css" integrity="sha512-vKMx8UnXk60zUwyUnUPM3HbQo8QfmNx7+ltw8Pm5zLusl1XIfwcxo8DbWCqMGKaWeNxWA8yrx5v3SaVpMvR3CA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+<style>
+  .project-card {
+  background: #241f1a;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid skyblue;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.project-card p {
+  flex-grow: 1;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.project-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background: skyblue;
+  color: #000;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+}
+
+
+.edu-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.skill-card {
+  background: #393129;
+  border-radius: 20px;
+  padding: 40px 25px;
+  border: 1px solid #5ecbff;
+  transition: 0.4s ease;
+  height: 100%;
+}
+
+.skill-card i {
+  font-size: 75px;
+  margin-bottom: 18px;
+  color: #5ecbff;
+}
+
+.skill-card h4 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.skill-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(94,203,255,0.6);
+}
+
+
+</style>
+
+  <style>
+
+ .project-card {
+      background: #241f1a;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid skyblue;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #241f1a;
+      color: #fff;
+    }
+
+    a { text-decoration: none; }
+
+    /* HEADER */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #241f1a;
+      padding: 15px 8%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 999;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 600;
+      color: skyblue;
+    }
+
+    .navbar {
+      display: flex;
+      gap: 30px;
+    }
+
+    .navbar a {
+      color: #fff;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      color: skyblue;
+    }
+
+    #menu-icon {
+      display: none;
+      font-size: 26px;
+      color: skyblue;
+      cursor: pointer;
+    }
+
+    /* HERO SECTION */
+    .home {
+      padding: 130px 8% 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .home-text {
+      max-width: 600px;
+    }
+
+    .home-text h3 {
+      font-size: 22px;
+    }
+
+    .home-text h1 {
+      font-size: 42px;
+      color: skyblue;
+      margin: 10px 0;
+    }
+
+    .home-text p {
+      font-size: 14px;
+      line-height: 1.6;
+      margin: 15px 0 25px;
+    }
+
+    .socials {
+      display: flex;
+      gap: 15px;
+    }
+
+    .socials a {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid skyblue;
+      display: grid;
+      place-items: center;
+      color: skyblue;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      background: skyblue;
+      color: #241f1a;
+      box-shadow: 0 0 15px skyblue;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: skyblue;
+      color: #241f1a;
+      padding: 10px 28px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: transparent;
+      border: 1px solid skyblue;
+      color: #fff;
+    }
+
+    .profile-img img {
+      width: 380px;
+      border-radius: 50%;
+      border: 3px solid skyblue;
+      box-shadow: 0 0 25px skyblue;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-20px); }
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 70px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+      color: skyblue;
+    }
+
+    /* SKILLS */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 20px;
+    }
+
+    @media(max-width:1200px){
+      .skills-grid{grid-template-columns:repeat(3,1fr);}
+    }
+
+    @media(max-width:600px){
+      .skills-grid{grid-template-columns:repeat(2,1fr);}
+    }
+
+    .skill-card {
+      background: #393129;
+      padding: 25px;
+      text-align: center;
+      border-radius: 15px;
+      border: 1px solid skyblue;
+      transition: 0.3s;
+    }
+
+    .skill-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px skyblue;
+    }
+
+    .skill-card img {
+      width: 60px;
+      margin-bottom: 15px;
+    }
+
+    /* EDUCATION */ */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .edu-box {
+      background: #241f1a;
+      padding: 20px;
+      border-radius: 12px;
+      border: 1px solid skyblue;
+    }
+
+
+    /* CONTACT */
+    .contact-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      padding: 12px 15px;
+      background: transparent;
+      border: 1px solid skyblue;
+      border-radius: 25px;
+      color: #fff;
+      outline: none;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      background: #393129;
+      padding: 20px;
+      color: skyblue;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      .navbar {
+        position: absolute;
+        top: 60px;
+        right: 8%;
+        background: #241f1a;
+        flex-direction: column;
+        display: none;
+        padding: 15px;
+        border-radius: 10px;
+      }
+
+      .navbar.active { display: flex; }
+      #menu-icon { display: block; }
+
+      .home {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-img img { width: 260px; margin-top: 25px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">Osama Ahmad</a>
+  <i class="fas fa-bars" id="menu-icon"></i>
+  <nav class="navbar">
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+    <a href="#projects">Projects</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+  <div class="home-text">
+    <h3>Hello, It's Me</h3>
+    <h1>Osama Ahmad</h1>
+    <h3>I'm a <span style="color:skyblue">Web & Mobile App Developer</span></h3>
+    <p>Professional Software Engineer specializing in high-performance web & mobile applications using modern technologies and clean architecture.</p>
+
+    <div class="socials">
+      <!-- <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a> -->
+      <a href="https://wa.me/923253294825" target="_blank" class="whatsapp-link">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+    </div>
+
+    <!-- <a href="#" class="btn">Download CV</a> -->
+  </div>
+
+  <div class="profile-img">
+    <img src="images/osama.png" alt="Osama Ahmad" />
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p style="text-align:center; max-width:900px; margin:auto; line-height:1.8;">
+    I'm <strong>Osama Ahmad</strong>, a Full Stack Developer from Karachi with a passion for delivering high-quality digital solutions. I specialize in creating robust, scalable, and user-centric web applications that help businesses streamline operations, engage users, and achieve measurable results.  
+  </p>
+  <p style="text-align:center; max-width:900px; margin:auto; line-height:1.8;">
+    In addition, I develop intuitive and efficient mobile applications that provide seamless experiences across devices, ensuring optimal performance and user satisfaction. My approach combines strategic planning, thoughtful design, and precise execution to turn ideas into impactful digital products.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+<div class="container">
+  <div class="row text-center justify-content-center">
+
+    <!-- TECH SKILLS -->
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-html5-plain colored"></i><h4>HTML</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-css3-plain colored"></i><h4>CSS</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-bootstrap-plain colored"></i><h4>Bootstrap</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-javascript-plain colored"></i><h4>JavaScript</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-jquery-plain colored"></i><h4>jQuery</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-php-plain colored"></i><h4>PHP</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-laravel-plain colored"></i><h4>Laravel</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-nodejs-plain colored"></i><h4>Node.js</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-express-original colored"></i><h4>Express.js</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-mysql-plain colored"></i><h4>MySQL</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-mongodb-plain colored"></i><h4>MongoDB</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-react-original colored"></i><h4>React JS</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-nextjs-original"></i><h4>Next JS</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-vuejs-plain colored"></i><h4>Vue.js</h4></div>
+    </div>
+
+    <div class="col-xl-3 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-react-original colored"></i><h4>React Native</h4></div>
+    </div>
+
+    <div class="col-xl-2 col-md-3 mt-5">
+      <div class="skill-card"><i class="devicon-flutter-plain colored"></i><h4>Flutter</h4></div>
+    </div>
+
+    <div class="col-xl-3 col-md-5 mt-5">
+      <div class="skill-card"><i class="devicon-wordpress-plain colored"></i><h4>WordPress</h4></div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="col-xl-6 col-md-7 mt-5">
+      <div class="skill-card"><i class="fas fa-mobile-alt"></i><h4>Mobile App Development</h4></div>
+    </div>
+
+    <div class="col-xl-6 col-md-6 mt-5">
+      <div class="skill-card"><i class="fas fa-globe"></i><h4>Web Application Development</h4></div>
+    </div>
+
+    <div class="col-xl-6 col-md-6 mt-5">
+      <div class="skill-card"><i class="fas fa-code"></i><h4>Custom Software Development</h4></div>
+    </div>
+
+    <div class="col-xl-6 col-md-6 mt-5">
+      <div class="skill-card"><i class="fas fa-shopping-cart"></i><h4>Ecommerce Development</h4></div>
+    </div>
+
+    <div class="col-xl-4 col-md-6 mt-5">
+      <div class="skill-card"><i class="fas fa-tools"></i><h4>Website Maintenance</h4></div>
+    </div>
+
+  </div>
+</div>
+
+
+
+</section>
+
+
+<!-- EDUCATION SECTION -->
+
+<section id="education" class="education-section">
+  <h2 class="section-title">Education & Qualifications</h2>
+
+  <div class="edu-grid row">
+
+    <div class="edu-box col-12 ">
+      <h3>Intermediate (Pre-Engineering / Computer Science)</h3>
+      <p>Haji Abdullah Haroon Government College, Karachi</p>
+      <span>2018 - 2020</span>
+    </div>
+
+    <div class="edu-box col-12 my-4">
+      <h3>Diploma in Software Engineering</h3>
+      <p>Aptech Pakistan</p>
+      <span>2021 - 2024</span>
+    </div>
+
+    <div class="edu-box col-12">
+      <h3>Diploma in Front-End Development</h3>
+      <p>Career Boosting Learning Center</p>
+      <span>2023 - 2024</span>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="section-title">Contact Me</h2>
+
+<form id="contactForm" class="contact-form container">
+  <div class="row">
+
+    <div class="col-xl-6 mb-4">
+      <input type="text" name="fullname" class="form-control" placeholder="Enter Your Full Name" required />
+    </div>
+
+    <div class="col-xl-6 mb-4">
+      <input type="email" name="email" class="form-control" placeholder="Enter Your Email" required />
+    </div>
+
+    <div class="col-xl-6 mb-4">
+      <input type="text" name="phone" class="form-control" placeholder="Enter Your Phone Number" required />
+    </div>
+
+    <div class="col-xl-6 mb-4">
+      <input type="text" name="subject" class="form-control" placeholder="Enter Subject" required />
+    </div>
+
+    <div class="col-xl-12 mb-4">
+      <textarea name="message" class="form-control" rows="5" placeholder="Enter Your Message" required></textarea>
+    </div>
+
+    <div class="col-xl-12 text-center">
+      <button class="btn btn-primary" type="submit">Send Message</button>
+    </div>
+
+  </div>
+</form>
+
+<!-- jQuery (REQUIRED for toastr) -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Toastr JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js" integrity="sha512-VEd+nq25CkR676O+pLBnDW09R7VQX9Mdiij052gVCp5yVH3jGtH70Ho/UUv4mJDsEdTvqRCFZg0NKGiojGnUCw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>
+toastr.options = {
+  "closeButton": true,
+  "progressBar": true,
+  "positionClass": "toast-top-right",
+  "timeOut": "4000"
+};
+</script>
+
+
+    <!-- email js -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+<script>
+(function(){
+  emailjs.init("szfxZH4nXcEhoxJOF"); // yahan apni REAL public key lagao
+})();
+</script>
+
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+
+  emailjs.sendForm(
+    'service_ai8phmo',
+    'template_jw8wycb', 
+    this
+  ).then(function() {
+      toastr.success('Message sent successfully ✅');
+      document.getElementById('contactForm').reset();
+  }, function(error) {
+      toastr.error('Failed to send ❌ : ' + error.text);
+  });
+});
+</script>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+
+  <div class="container">
+    <div class="row justify-content-center">
+
+     
+      <!-- Project 2 -->
+      <div class="col-lg-4 col-md-6 mt-4 d-flex">
+        <div class="project-card w-100">
+          <div class="project-content">
+            <h4>Telehealth Doctor Appointment System</h4>
+            <p>
+              Healthcare platform with Admin, Doctor and Patient roles. Patients can book appointments, describe illness,
+              and consult doctors via video or physical visit scheduling.
+            </p>
+            <a href="https://thc-telehealth.edu-log.com" target="_blank" class="project-btn">View Live System</a>
+          </div>
+        </div>
+      </div>
+
+     
+      <!-- Project 4 -->
+      <div class="col-lg-4 col-md-6 mt-4 d-flex">
+        <div class="project-card w-100">
+          <div class="project-content">
+            <h4>Hi5 Consulting Job Portal</h4>
+            <p>
+              Recruitment portal supporting Admin, Finance, HR, Recruiter and Sales roles with complete hiring,
+              job posting and applicant tracking workflow.
+            </p>
+            <a href="https://portal.hi5-consulting.com" target="_blank" class="project-btn">View Live Portal</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="col-lg-4 col-md-6 mt-4 d-flex">
+        <div class="project-card w-100">
+          <div class="project-content">
+            <h4>Hi5 Consulting Corporate Website</h4>
+            <p>
+              Dynamic business website managed through admin panel with modern UI, responsive layout and professional brand presentation.
+            </p>
+            <a href="https://hi5-consulting.com/" target="_blank" class="project-btn">View Website</a>
+          </div>
+        </div>
+      </div>
+
+     <!-- Project - University Management System (Panels) -->
+<div class="col-lg-4 col-md-6 mt-4 d-flex">
+  <div class="project-card w-100">
+    <div class="project-content">
+      <h4>University Management System (Panels)</h4>
+    <p>
+  Complete academic management system with Admin, Instructor and Student panels. 
+  Features include attendance management, gradebook system, certificate requests, internal messaging,
+  group discussions and online meeting functionality. 
+
+  <span id="moreText" class="d-none">
+    The system also supports multi-language functionality and multiple theme options, allowing users to personalize 
+    interface appearance and user experience according to their preferences. 
+    All modules are dynamically controlled through a centralized admin dashboard.
+  </span>
+
+  <span 
+    onclick="showHideToggle()" 
+    id="toggleBtn" 
+    style="color:#0d6efd; cursor:pointer; font-weight:500;">
+    See more
+  </span>
+</p>
+
+<a href="https://demok.k-hub.ac/login" target="_blank" class="project-btn">View Panels</a>
+
+<script>
+function showHideToggle() {
+  const moreText = document.getElementById("moreText");
+  const toggleBtn = document.getElementById("toggleBtn");
+
+  if (moreText.classList.contains("d-none")) {
+    moreText.classList.remove("d-none");
+    toggleBtn.innerText = "See less";
+  } else {
+    moreText.classList.add("d-none");
+    toggleBtn.innerText = "See more";
+  }
+}
+</script>
+
+    </div>
+  </div>
+</div>
+
+<!-- Project - University Management System Website -->
+<div class="col-lg-4 col-md-6 mt-4 d-flex">
+  <div class="project-card w-100">
+    <div class="project-content">
+      <h4>University Management System Website</h4>
+      <p>
+        Official front-facing website for the University Management System with fully dynamic content. 
+        Modern responsive design showcasing university information, programs, admissions and announcements 
+        managed directly through the admin panel.
+      </p>
+      <a href="https://demok.k-hub.ac/" target="_blank" class="project-btn">View Website</a>
+    </div>
+  </div>
+</div>
+
+
+
+       <!-- Project 1 -->
+      <div class="col-lg-4 col-md-6 mt-4 d-flex">
+        <div class="project-card w-100">
+          <div class="project-content">
+            <h4>Green School Management System</h4>
+            <p>
+              Multi-school management system for Green School Morocco with Super Admin, School Admin and Student roles. 
+              Super Admin manages multiple schools, classes, sections and students with full control and monitoring.
+            </p>
+            <a href="https://gsm.edu-log.com" target="_blank" class="project-btn">View Live System</a>
+          </div>
+        </div>
+      </div>
+
+       <!-- Project 3 -->
+      <div class="col-lg-4 col-md-6 mt-4 d-flex">
+        <div class="project-card w-100">
+          <div class="project-content">
+            <h4>Institute Document Submission System</h4>
+            <p>
+              Multi-step admission system with Admin & Student roles featuring automated email notifications,
+              approval workflow and dynamic form management via admin panel.
+            </p>
+            <a href="https://document-sub-system.edu-log.com/login" target="_blank" class="project-btn">View Live System</a>
+          </div>
+        </div>
+      </div>
+
+
+
+      <!-- ✅ NEW PROJECT 7 - HRM SYSTEM -->
+      <div class="col-lg-4 col-md-6 mt-4 d-flex">
+        <div class="project-card w-100">
+          <div class="project-content">
+            <h4>HRM - Human Resource Management System</h4>
+            <p>
+              Professional HR Management system with Admin and Employee roles.
+              Includes employee management, attendance tracking, payroll system,
+              leave management, performance monitoring and department control through centralized dashboard.
+            </p>
+            <a href="https://portal.hi5-consulting.com/" target="_blank" class="project-btn">View System</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+<footer>
+  © <span id="year"></span> Osama Ahmad | All Rights Reserved
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+
+<script>
+  const menuIcon = document.getElementById('menu-icon');
+  const navbar = document.querySelector('.navbar');
+
+  menuIcon.onclick = () => {
+    navbar.classList.toggle('active');
+  };
+</script>
+
+</body>
+</html>
